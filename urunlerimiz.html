@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünlerimiz — Abdo Phones</title>
+  <meta name="description" content="Abdo Phones ürün kataloğu: iPhone, Samsung Galaxy, Google Pixel ve daha fazlası. Premium akıllı telefonlar en iyi fiyatlarla.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Abdo<span class="dot">.</span>Phones</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="urunlerimiz.html" class="active">Ürünlerimiz</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartTrigger" aria-label="Sepeti aç">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Menü">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HEAD ===== -->
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow reveal in">Koleksiyon</span>
+        <h2 class="reveal in">Ürünlerimiz</h2>
+        <p class="reveal in">Dünyanın en saygın markalarından özenle seçilmiş amiral gemisi akıllı telefonlar. Her biri resmi garantili ve stoklarımızda.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT GRID ===== -->
+  <section class="section" style="padding-top:48px;">
+    <div class="container">
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Abdo<span class="dot">.</span>Phones</div>
+          <p class="muted">Premium teknoloji perakendecisi. En yeni akıllı telefonları güven ve kaliteyle buluşturuyoruz.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Mağaza</h5>
+          <a href="urunlerimiz.html">Tüm Ürünler</a>
+          <a href="urunlerimiz.html">iPhone</a>
+          <a href="urunlerimiz.html">Samsung</a>
+          <a href="urunlerimiz.html">Google</a>
+        </div>
+        <div class="footer-col">
+          <h5>Kurumsal</h5>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="hakkimizda.html">Kalite Sözümüz</a>
+          <a href="iletisim.html">İletişim</a>
+        </div>
+        <div class="footer-col">
+          <h5>Destek</h5>
+          <a href="iletisim.html">Yardım Merkezi</a>
+          <a href="iletisim.html">Garanti</a>
+          <a href="iletisim.html">Kargo & Teslimat</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Abdo Phones. Tüm hakları saklıdır.</p>
+        <p>İstanbul, Türkiye · KVKK & Gizlilik Politikası</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Alışveriş sepeti">
+    <div class="cart-header">
+      <h3>Sepetim</h3>
+      <button class="cart-close" id="cartClose" aria-label="Kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Toplam</span><span id="cartTotal">0,00 ₺</span></div>
+      <div class="cart-actions">
+        <button class="btn btn-primary btn-block">Ödemeye Geç</button>
+        <button class="clear-cart-btn" id="clearCartBtn">Sepeti Temizle</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
